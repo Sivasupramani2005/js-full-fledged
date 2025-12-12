@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let str="Hello";
+        let str1="World";
+        let str3=str+str1;
+        {
+        console.log(str3)
+        }
+        console.log(str+" "+str1+" "+"Welcome To Javascript")
+
+        // template string or template literals(``) it will introduce on version E56.
+
+        let newstr=`javascript`;
+        console.log(newstr)
+
+        // String interpolation.
+
+        let newstr1=`${newstr}   hello user`;
+        console.log(newstr1)
+
+        // differntiate between normal and template string concatenation.
+
+        let num=5;
+        let num1=1;
+
+        //  Normal string concatenatrion.
+         console.log(num+"*"+num1+"="+(num*num1)) ;
+        
+        //  Template string.
+        console.log(`${num}*${num1}= ${num*num1}`);
+
+
+        let name="shiva";
+        let multi=10;
+
+        console.log(`${name}*${multi} = ${multi*multi}`)
+
+        console.log(multi+"*"+multi+"="+(multi*multi));
+        
+
+    </script>
+</body>
+</html>
